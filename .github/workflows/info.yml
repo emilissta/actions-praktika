@@ -1,0 +1,8 @@
+name: Info
+on: push
+
+jobs:
+  info:
+    runs-on: ubuntu-latest
+    steps:
+      - run: whoami; pwd; ls -la
