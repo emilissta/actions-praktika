@@ -5,6 +5,8 @@ git status
 
 # patirkinti ar yra pakeitimu
 
+echo "$(git status --porcelain)"
+
 if [[ -z "$(git status --porcelain)" ]]; then
 	echo "nera pakeitimu"
 	exit 0
