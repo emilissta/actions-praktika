@@ -7,8 +7,9 @@ jobs:
     steps:
       - run: echo "Task 1"
   darbas2:
-    run-on: ubuntu-latest
+    steps:
+    runs-on: ubuntu-latest
       - run: echo "Task 2"
   darbas3:
-    run-on: ubuntu-latest
+    runs-on: ubuntu-latest
       - run: echo "Task 3"
