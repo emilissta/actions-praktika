@@ -9,7 +9,7 @@ jobs:
   darbas2:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Task 2"
+      - run: echo "Task 2"; exit 1
   darbas3:
     runs-on: ubuntu-latest
     steps:
