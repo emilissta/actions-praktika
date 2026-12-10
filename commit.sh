@@ -5,7 +5,7 @@ git status
 
 # patirkinti ar yra pakeitimu
 
-echo "$(git status --porcelain)"
+#echo "$(git status --porcelain)"
 
 if [[ -z "$(git status --porcelain)" ]]; then
 	echo "nera pakeitimu"
@@ -30,4 +30,4 @@ fi
 
 
 # prideda atnaujinimus ir siuncia pakeitimus 
-git add . && git commit -m "commit_message" && git push
+git add . && git commit -m "$commit_message" && git push
