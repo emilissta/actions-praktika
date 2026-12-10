@@ -1,0 +1,12 @@
+name: CI patikros
+on: push
+
+jobs:
+  patikros:
+    runs-on: ubuntu-latest
+    steps:
+      - name: parisiusti repozitorija
+        uses: actions/chekout@v6
+      - name: patikrinti sveikinimo skripta
+        run: ./pavyzdziai/sveikas-testas.sh
+        working-directory: failai
