@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 
-S=./failai/scripts/sveikas.sh
+S=./scripts/sveikas.sh
 
 PASS=0
 FAIL=0
