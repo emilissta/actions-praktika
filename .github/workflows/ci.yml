@@ -8,4 +8,5 @@ jobs:
       - name: parisiusti repozitorija
         uses: actions/checkout@v6
       - name: patikrinti sveikinimo skripta
-        run: .failai/pavyzdziai/sveikas-testas.sh
+        run: ./pavyzdziai/sveikas-testas.sh
+        working-directory: failai
