@@ -1,0 +1,9 @@
+name: skriptas
+on: push
+
+jobs:
+  task1:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@6
+      - run: ./failai/uzduotys/task1.sh
