@@ -1,0 +1,16 @@
+name: grandine
+on: push
+
+jobs:
+  testai:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "testai"; exit 1
+  surinkimas:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "surinkimas"
+  diegimas:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "testai"
