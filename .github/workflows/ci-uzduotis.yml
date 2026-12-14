@@ -9,4 +9,4 @@ jobs:
         uses: actions/checkout@v6
       - name: patikrinti prekes.sh scirpta
         run: ./prekes-testas.sh
-        working-directory: failai
+        working-directory: failai/prekes
