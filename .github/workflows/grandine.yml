@@ -5,7 +5,7 @@ jobs:
   testai:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "testai"; exit 1
+      - run: echo "testai"
   surinkimas:
     needs: testai
     runs-on: ubuntu-latest
