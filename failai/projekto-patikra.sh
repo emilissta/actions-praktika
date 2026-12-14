@@ -7,7 +7,7 @@ if [[ "$#" -ne 3 ]]; then
 fi
 
 
-if [[ -d "$1" && -f "$1/$2" &&  -f "$1/nustatymai.txt" ]]; then
+if [[ -d "$1" && -f "$1/$2" &&  -f "$1/$3" ]]; then
 	echo "projektas paruostas"
 	exit 0
 else
