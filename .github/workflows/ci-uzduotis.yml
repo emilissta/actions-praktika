@@ -1,0 +1,12 @@
+name: CI uzduotis
+on: push
+
+jobs:
+  patikros:
+    runs-on: ubuntu-latest
+    steps:
+      - name: parsisiusti repozitorija
+        uses: actions/checkout@v6
+      - name: patikrinti prekes.sh scirpta
+        run: ./prekes-testas.sh
+        working-directory: failai
