@@ -1,0 +1,12 @@
+name: projekto patikra
+on: push
+
+jobs:
+  patikra:
+    runs-on: ubuntu-latest
+    steps:
+      - name: parisiusti repozitorija
+        uses: actions/checkout@v6
+      - name: patikrinti projekto-patikra.sh skripta
+        run: ./failai/projekto-patikra.sh
+        working-directory: failai
