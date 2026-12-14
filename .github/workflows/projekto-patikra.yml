@@ -7,6 +7,6 @@ jobs:
     steps:
       - name: parisiusti repozitorija
         uses: actions/checkout@v6
-      - name: patikrinti projekto-patikra-testas.sh skripta
-        run: ./projekto-patikra.sh
+      - name: patikrinti projekto-patikra.sh skripta
+        run: ./projekto-patikra-testas.sh
         working-directory: failai
