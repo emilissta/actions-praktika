@@ -3,8 +3,8 @@
 
 if [[ -f "$1" ]]; then
 	echo "failas yra"
-	exit 1
+	exit 0
 else
 	echo "failo nera"
-	exit 0
+	exit 1
 fi
