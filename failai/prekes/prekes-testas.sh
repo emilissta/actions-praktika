@@ -36,7 +36,7 @@ else
         FAIL=$((FAIL + 1))
 fi
 
-
+#tikrina ar yra instrukacija
 OUT=$( { "$S" 1>/dev/null; } 2>&1 )
 KODAS=$?
 
