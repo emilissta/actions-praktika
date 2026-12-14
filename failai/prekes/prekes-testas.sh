@@ -10,7 +10,7 @@ FAIL=0
 echo "Testas: $S"
 
 # su dviem argumentais
-OUT=$("$S" Kyga Puodelis 2>/dev/null)
+OUT=$("$S" Knyga Puodelis 2>/dev/null)
 KODAS=$?
 
 if [[ "$OUT" == $'Preke: Knyga\nPreke: Puodelis\nPrekiu kiekis: 2' ]] && [[ $KODAS == 0 ]]; then
