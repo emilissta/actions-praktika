@@ -5,7 +5,7 @@ jobs:
   patikros:
     runs-on: ubuntu-latest
     steps:
-      - name: parisiusti repozitorija
+      - name: parsisiusti repozitorija
         uses: actions/checkout@v6
       - name: patikrinti sveikinimo skripta
         run: ./pavyzdziai/sveikas-testas.sh
