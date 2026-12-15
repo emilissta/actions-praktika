@@ -10,7 +10,7 @@ fi
 
 kiekis=0
 for preke in "$@"; do
-  echo "Preke: $preke"
+  echo "produktas: $preke"
   kiekis=$(($kiekis + 1))
 done
 echo "Prekiu kiekis: $kiekis"

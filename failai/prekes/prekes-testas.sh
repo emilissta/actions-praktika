@@ -13,13 +13,14 @@ echo "Testas: $S"
 OUT=$("$S" Knyga Puodelis 2>/dev/null)
 KODAS=$?
 
-if [[ "$OUT" == $'Preke: Knyga\nPreke: Puodelis\nPrekiu kiekis: 2' ]] && [[ $KODAS == 0 ]]; then
+if [[ "$OUT" == $'produktas: Knyga\nproduktas: Puodelis\nPrekiu kiekis: 2' ]] && [[ $KODAS == 0 ]]; then
         echo "✅ Isvestis sutapo, kodas: $KODAS"
         PASS=$((PASS + 1))
 else
         echo "❌ isvestis nesutapo"
         echo "gauta: (kodas: $KODAS): $OUT"
         FAIL=$((FAIL + 1))
+	exit 1
 fi
 
 
@@ -34,6 +35,7 @@ else
         echo "❌ stdout nera tuscias"
         echo "gauta: (kodas: $KODAS): $OUT"
         FAIL=$((FAIL + 1))
+	exit 1
 fi
 
 #tikrina ar yra instrukacija
@@ -47,6 +49,7 @@ else
         echo "❌ neturi instrukcijos arba ji netiksli"
         echo "gauta: $OUT"
 	FAIL=$((FAIL + 1))
+	exit 1
 fi
 
 
@@ -57,5 +60,3 @@ if [[ "$FAIL" > 0 ]]; then
 	echo 1
 	exit 1
 fi
-
-echo $?
