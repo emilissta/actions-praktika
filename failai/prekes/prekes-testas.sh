@@ -20,6 +20,7 @@ else
         echo "❌ isvestis nesutapo"
         echo "gauta: (kodas: $KODAS): $OUT"
         FAIL=$((FAIL + 1))
+	exit 1
 fi
 
 
@@ -34,6 +35,7 @@ else
         echo "❌ stdout nera tuscias"
         echo "gauta: (kodas: $KODAS): $OUT"
         FAIL=$((FAIL + 1))
+	exit 1
 fi
 
 #tikrina ar yra instrukacija
@@ -47,6 +49,7 @@ else
         echo "❌ neturi instrukcijos arba ji netiksli"
         echo "gauta: $OUT"
 	FAIL=$((FAIL + 1))
+	exit 1
 fi
 
 
