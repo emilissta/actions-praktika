@@ -1,0 +1,11 @@
+name: vaisiu patikra
+on: push
+
+jobs:
+  testas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: paleisti vaisiu testa
+        run: ./vaisiai-testas.sh
+        working-directory: failai/vaisiai
