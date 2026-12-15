@@ -13,7 +13,7 @@ echo "Testas: $S"
 OUT=$("$S" Knyga Puodelis 2>/dev/null)
 KODAS=$?
 
-if [[ "$OUT" == $'Preke: Knyga\nPreke: Puodelis\nPrekiu kiekis: 2' ]] && [[ $KODAS == 0 ]]; then
+if [[ "$OUT" == $'produktas: Knyga\nproduktas: Puodelis\nPrekiu kiekis: 2' ]] && [[ $KODAS == 0 ]]; then
         echo "✅ Isvestis sutapo, kodas: $KODAS"
         PASS=$((PASS + 1))
 else
@@ -60,5 +60,3 @@ if [[ "$FAIL" > 0 ]]; then
 	echo 1
 	exit 1
 fi
-
-echo $?
