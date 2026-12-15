@@ -5,7 +5,8 @@ jobs:
   testas:
     runs-on: ubuntu-latest
     steps:
+      - name: parsisiusti repozitorija
         uses: actions/checkout@v6
-      - name: paleisti testa
+      - name: patikrinti http-status.sh skripta
         run: ./http-status-testas.sh
         working-directory: failai
