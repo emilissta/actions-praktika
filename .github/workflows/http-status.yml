@@ -5,6 +5,7 @@ jobs:
   testas:
     runs-on: ubuntu-latest
     steps:
-      uses: actions/checkout@v6
-      run: ./http-status-testas.sh
-      working-directory: failai
+        uses: actions/checkout@v6
+      - name: paleisti testa
+        run: ./http-status-testas.sh
+        working-directory: failai
